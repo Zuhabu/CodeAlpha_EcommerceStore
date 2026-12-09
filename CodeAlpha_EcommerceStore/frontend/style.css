@@ -1,0 +1,181 @@
+
+/* ======================================
+   Shopora - MAIN STYLESHEET
+====================================== */
+
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-icon {
+    font-size: 150px;
+    opacity: 0.9;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #212529;
+}
+
+/* Category Cards */
+.category-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card i {
+    font-size: 45px;
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.category-card h5 {
+    font-weight: bold;
+}
+
+/* Product Cards */
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    height: 100%;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Product Images */
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #f1f1f1;
+}
+
+.product-card .card-body {
+    padding: 20px;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-price {
+    color: #0d6efd;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.product-card .btn {
+    margin-top: auto;
+}
+
+/* Footer */
+.footer {
+    background: #212529;
+    color: white;
+    padding: 35px 0;
+    margin-top: 60px;
+}
+
+/* Registration Page */
+.register-section {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 15px;
+}
+
+.register-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+    width: 100%;
+    max-width: 500px;
+}
+
+.register-card h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.register-card .form-control {
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.register-card button {
+    padding: 12px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 65px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-icon {
+        font-size: 100px;
+        margin-top: 35px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
